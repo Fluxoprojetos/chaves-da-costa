@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 76 302 206" role="img" aria-label="Chaves da Costa">
+  <defs>
+    <linearGradient id="a-lima" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ECFF9A"/><stop offset="0.55" stop-color="#C8FF2E"/><stop offset="1" stop-color="#9BC80F"/></linearGradient>
+    <linearGradient id="a-vio" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9C86FF"/><stop offset="1" stop-color="#5A3BEB"/></linearGradient>
+  </defs>
+  <g transform="rotate(-24 165 150)">
+    <g transform="translate(9 12)" fill="#5E7A00">
+      <circle cx="88" cy="150" r="64" fill="none" stroke="#5E7A00" stroke-width="32"/>
+      <rect x="148" y="135" width="140" height="30" rx="15"/>
+      <path d="M206 160 q18 40 36 0 q18 40 36 0 Z"/>
+    </g>
+    <circle cx="88" cy="150" r="64" fill="none" stroke="url(#a-lima)" stroke-width="32"/>
+    <rect x="148" y="135" width="140" height="30" rx="15" fill="url(#a-lima)"/>
+    <path d="M206 160 q18 40 36 0 q18 40 36 0 Z" fill="url(#a-lima)"/>
+    <path d="M58 106 A64 64 0 0 1 132 104" fill="none" stroke="#FAFFE0" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+    <path d="M160 140 H276" stroke="#FAFFE0" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+    <path d="M66 169 L92 143 L118 169 V189 H66 Z" fill="#3A22A8"/>
+    <path d="M62 164 L88 138 L114 164 V184 H62 Z" fill="url(#a-vio)"/>
+    <path d="M66 162 L88 140" stroke="#CFC4FF" stroke-width="3" stroke-linecap="round"/>
+    <rect x="82" y="168" width="12" height="16" rx="2" fill="#0D0F1C"/>
+  </g>
+</svg>
