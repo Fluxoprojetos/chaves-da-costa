@@ -3,441 +3,460 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chaves da Costa</title>
-<meta name="description" content="Imóveis para temporada, aluguel e venda de Macaé à Região dos Lagos, direto com quem anuncia. Um produto Fluxo Digital.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Fluxo Digital Portfólio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday: classificados do litoral, simples e confiável
-   IDEA o chaveiro de imobiliária de praia: etiqueta com argola, código e preço
-   PICTURE cena do litoral à noite-azulada com casas na orla e uma grande etiqueta de chave pendurada
-   COLOUR Tinta #0D0F1C nas faixas, Gelo #F4F3EE no fundo, Limão #C8FF2E como destaque, Violeta #6C4CFF de apoio
-   TYPE Space Grotesk (títulos) + Inter (textos), da marca Fluxo
-   LAYOUT laptop: título e busca à esquerda, cena à direita; celular: título, cena, busca, lista */
-:root{color-scheme:light dark;--tinta:#0D0F1C;--lima:#C8FF2E;--gelo:#F4F3EE;--bg:light-dark(#F4F3EE,#0D0F1C);--card:light-dark(#ffffff,#161a2e);--ink:light-dark(#0D0F1C,#F4F3EE);--mute:light-dark(#5A5D6B,#a6a9b8);--line:light-dark(#dddbd2,#272b42);--vio:light-dark(#6C4CFF,#a08cff)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE occasion: portfólio de estúdio, confiante e direto
+   IDEA a marca Fluxo Digital: barras de velocidade, trabalhos passando em fluxo
+   PICTURE vitrine com os quatro trabalhos (sistema, app, site, carrossel) sobre rastros de movimento
+   COLOUR tinta #0D0F1C dominante, gelo #F4F3EE nas seções claras, limão #C8FF2E acento, violeta #6C4CFF apoio
+   TYPE Space Grotesk títulos + Inter textos (identidade da marca)
+   LAYOUT laptop: título em cima, vitrine larga embaixo; celular: título, vitrine em pilha, botão */
+:root{color-scheme:dark;--tinta:#0D0F1C;--tinta2:#161a2e;--limao:#C8FF2E;--violeta:#6C4CFF;--gelo:#F4F3EE;--grafite:#5A5D6B;--cinza:#a9abb8}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--tinta);color:var(--gelo);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
-a{color:inherit}img{max-width:100%}
-.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:0;font:600 16px Inter,sans-serif;cursor:pointer;text-decoration:none;white-space:nowrap}
-.btn:focus-visible,select:focus-visible,.tab:focus-visible,.card a:focus-visible{outline:3px solid var(--vio);outline-offset:2px}
-.lima{background:var(--lima);color:var(--tinta)}.lima:hover{filter:brightness(.95)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.claro{background:var(--gelo);color:var(--tinta)}
+.claro .sub{color:var(--grafite)}
+.sub{color:var(--cinza);max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--limao);color:var(--tinta);font-weight:600;text-decoration:none;white-space:nowrap;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--violeta);outline-offset:3px}
+.btn.sec{background:transparent;color:var(--gelo);border:1.5px solid #3a3e55}
+/* topo */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--tinta) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #22263a}
+nav .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);max-width:none}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca b{font:700 22px/1 "Space Grotesk",sans-serif;display:block}
+.marca b i{font-style:normal;color:var(--limao)}
+.marca small{display:block;font:600 10px/1.4 "Space Grotesk",sans-serif;letter-spacing:.35em;color:var(--cinza)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;color:var(--cinza)}
+.links a:hover{color:var(--gelo)}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+/* abertura */
+.hero{position:relative;overflow:hidden}
+.rastros{position:absolute;inset:0;pointer-events:none;opacity:.55}
+.rastros span{position:absolute;height:3px;border-radius:3px;left:-40%;animation:passa 7s linear infinite}
+@keyframes passa{to{transform:translateX(260%)}}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(38px,6vw,76px);max-width:16ch}
+.hero h1 span{color:var(--limao)}
+.hero .sub{margin-top:18px;font-size:clamp(16px,1.6vw,19px)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.vitrine{display:grid;grid-template-columns:1.5fr .75fr .75fr 1fr;gap:18px;align-items:end;margin-top:clamp(36px,5vw,64px)}
+.vitrine figure{margin:0}
+.vitrine figcaption{margin-top:10px;font-size:14px;color:var(--cinza)}
+/* janelas e telas desenhadas */
+.janela{background:#fff;color:#1d2030;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px #0007;font-size:12px}
+.janela .barra{display:flex;gap:6px;align-items:center;padding:8px 10px;background:#e9e8e3}
+.janela .barra i{width:9px;height:9px;border-radius:50%;background:#c9c7bf}
+.janela .barra em{font-style:normal;margin-left:8px;color:#6b6e7a;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ficha{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:14px}
+.foto{width:64px;height:76px;border-radius:8px;background:linear-gradient(160deg,#d7d5ff,#a99bff)}
+.campo{display:grid;gap:2px;margin-bottom:7px}
+.campo small{color:#80828e;font-size:10px}
+.campo span{border:1px solid #dcdbe3;border-radius:5px;padding:3px 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.botoes{display:flex;gap:6px;padding:0 14px 14px;flex-wrap:wrap}
+.botoes span{background:var(--violeta);color:#fff;border-radius:6px;padding:5px 10px;font-weight:600}
+.botoes span+span{background:#1d2030}
+.cel{background:#111;border-radius:26px;padding:8px;box-shadow:0 18px 40px #0007;max-width:200px;margin-inline:auto}
+.cel .tela{background:#f6f3e8;color:#2c3a30;border-radius:19px;padding:14px 12px;font-size:11.5px;min-height:300px;display:flex;flex-direction:column;gap:9px}
+.cel .ilha{width:54px;height:14px;background:#111;border-radius:9px;margin:-6px auto 2px}
+.cel h4{margin:0;font:600 13px/1.2 "Space Grotesk",sans-serif;color:#3d6b4f}
+.tempo{background:#dcebd9;border-radius:12px;padding:10px;text-align:center}
+.tempo b{display:block;font:700 22px/1.1 "Space Grotesk",sans-serif;color:#2f5a3f}
+.frase{background:#fff;border-radius:10px;padding:8px;font-style:italic;color:#56645a}
+.balao{background:#e7e1f7;border-radius:12px 12px 12px 3px;padding:8px;color:#3b345a}
+.balao.eu{background:#cfe5d3;border-radius:12px 12px 3px 12px;align-self:flex-end;max-width:80%;color:#2c3a30}
+.livro{display:grid;grid-template-columns:1fr 92px;gap:14px;align-items:center;padding:16px;background:#f3ecdc}
+.livro h5{margin:0 0 6px;font:700 17px/1.1 Lora,Georgia,serif;color:#2f4a3a}
+.livro p{color:#6d6553;font-size:11px;margin-bottom:10px}
+.livro .compra{display:inline-block;background:#b8924a;color:#fff;border-radius:6px;padding:5px 10px;font-weight:600}
+.capa{aspect-ratio:2/3;border-radius:4px;background:linear-gradient(170deg,#2f4a3a,#1d2e24);color:#e9d9ae;display:flex;align-items:flex-end;padding:8px;font:700 12px/1.1 Georgia,serif;box-shadow:6px 8px 0 #0002}
+.cards{position:relative;height:210px}
+.slide{position:absolute;width:150px;aspect-ratio:1;border-radius:10px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;font:600 15px/1.15 Georgia,serif;box-shadow:0 14px 30px #0006}
+.slide small{font:500 10px/1.3 Inter,sans-serif;opacity:.8}
+.s1{left:0;bottom:0;background:#f1e9d6;color:#2f4a3a;transform:rotate(-6deg)}
+.s2{left:24%;bottom:18px;background:#2f4a3a;color:#f1e9d6;transform:rotate(2deg)}
+.s3{right:0;bottom:4px;background:#c9a45c;color:#1f2b22;transform:rotate(7deg)}
+/* telas reais */
+.phone{background:#07080f;border:2px solid #2a2e48;border-radius:36px;padding:9px;box-shadow:0 24px 50px #000a;max-width:230px;margin-inline:auto}
+.phone img{display:block;width:100%;height:auto;border-radius:28px}
+.phone.g{max-width:270px}
+.dupla{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.dupla .phone{max-width:240px}
+.dupla .phone:last-child{margin-top:36px}
+.foto-real{position:relative;border-radius:18px;overflow:hidden;border:2px solid #2a2e48;box-shadow:0 24px 50px #000a}
+.foto-real img{display:block;width:100%;height:auto}
+.selo{position:absolute;left:12px;bottom:12px;background:var(--limao);color:var(--tinta);font:600 12px/1 Inter,sans-serif;padding:7px 11px;border-radius:999px}
+.feed{position:relative;height:250px}
+.mini{position:absolute;width:160px;aspect-ratio:1;border-radius:12px;padding:14px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;background-color:#0D0F1C;background-image:radial-gradient(#f4f3ee14 1.5px,transparent 2px);background-size:12px 12px;border:1.5px solid #2a2e48;color:#F4F3EE;box-shadow:0 18px 36px #000a;overflow:hidden}
+.mini b{font:700 17px/1.05 "Space Grotesk",sans-serif;letter-spacing:-.02em}
+.mini small{font:600 9px/1 "Space Grotesk",sans-serif;opacity:.6}
+.mini em{font-style:normal;background:#C8FF2E;color:#0D0F1C;padding:0 4px;border-radius:3px}
+.mini::after{content:"";position:absolute;left:-10%;right:-10%;bottom:14px;height:5px;border-radius:5px;background:#C8FF2E;box-shadow:0 5px 0 -1px #6C4CFF;transform:rotate(-4deg)}
+.m1{left:0;bottom:0;transform:rotate(-6deg)}
+.m2{left:26%;bottom:22px;transform:rotate(2deg);z-index:1}
+.m3{right:0;bottom:6px;transform:rotate(7deg);z-index:2}
+/* serviços */
+.titulo{display:grid;gap:14px;margin-bottom:clamp(28px,4vw,48px)}
+.titulo h2{font-size:clamp(32px,4vw,52px)}
+.servicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.serv{background:#fff;border-radius:18px;padding:26px;display:grid;gap:12px;align-content:start}
+.serv svg{width:52px;height:52px}
+.serv h3{font-size:24px}
+.serv ul{margin:4px 0 0;padding-left:18px;color:var(--grafite)}
+.serv li{margin:4px 0}
+/* portfólio */
+.casos{display:grid;gap:clamp(48px,6vw,80px)}
+.caso{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.caso:nth-child(even) .arte{order:2}
+.arte{background:var(--tinta2);border-radius:22px;padding:clamp(20px,3vw,40px);display:grid;place-items:center;min-height:320px;position:relative;overflow:hidden}
+.arte::before{content:"";position:absolute;inset:auto -10% 18% -10%;height:46px;background:repeating-linear-gradient(-60deg,transparent 0 22px,#C8FF2E18 22px 36px);transform:skewY(-4deg)}
+.arte>*{position:relative;width:100%}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--tinta);background:var(--limao);border-radius:999px;padding:3px 12px;width:fit-content}
+.tag.v{background:var(--violeta);color:#fff}
+.texto{display:grid;gap:14px}
+.texto h3{font-size:clamp(28px,3.2vw,40px)}
+.texto ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.texto li{padding-left:26px;position:relative;color:#d9d8d2}
+.texto li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:5px;border-radius:3px;background:var(--limao);transform:skewX(-30deg)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--cinza)}
+.meta b{color:var(--gelo);font-weight:600}
+.aviso{margin-top:clamp(36px,5vw,56px);font-size:13px;color:var(--cinza)}
+/* diferencial */
+.dif{background:var(--tinta2);border-block:1px solid #22263a}
+.dif-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.dif h2{font-size:clamp(32px,4.4vw,56px)}
+.dif h2 span{color:var(--limao)}
+.dif-num{background:var(--tinta);border:1px solid #2a2e46;border-radius:22px;padding:28px}
+.dif-num .big{font:700 clamp(72px,9vw,120px)/.9 "Space Grotesk",sans-serif;letter-spacing:-.04em;color:var(--gelo)}
+.dif-num .big em{font-style:normal;color:var(--limao)}
+.dif-num>p{color:var(--cinza);margin:6px 0 18px}
+.dif-num ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.dif-num li{padding-left:26px;position:relative;color:#d9d8d2}
+.dif-num li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:5px;border-radius:3px;background:var(--violeta);transform:skewX(-30deg)}
+@media(max-width:760px){.dif-grid{grid-template-columns:1fr}}
+/* setores e processo */
+.setores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.setor{border-top:4px solid var(--violeta);padding-top:14px}
+.setor:nth-child(odd){border-color:var(--tinta)}
+.setor h3{font-size:22px;margin-bottom:6px}
+.setor p{color:var(--grafite);font-size:15px}
+.passos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:clamp(44px,6vw,72px);counter-reset:p}
+.passo{position:relative;padding-top:58px}
+.passo::before{counter-increment:p;content:counter(p);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:12px;background:var(--tinta);color:var(--limao);display:grid;place-items:center;font:700 20px/1 "Space Grotesk",sans-serif;transform:skewX(-8deg)}
+.passo:not(:last-child)::after{content:"";position:absolute;top:21px;left:58px;right:-8px;height:3px;background:repeating-linear-gradient(90deg,var(--grafite) 0 8px,transparent 8px 14px)}
+.passo h3{font-size:20px;margin-bottom:6px}
+.passo p{color:var(--grafite);font-size:15px}
+/* contato */
+.fim{position:relative;overflow:hidden}
+.fim .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center}
+.fim h2{font-size:clamp(34px,4.6vw,60px)}
+.fim h2 span{color:var(--limao)}
+.contatos{background:var(--tinta2);border:1px solid #2a2e46;border-radius:20px;padding:26px;display:grid;gap:16px}
+.contatos small{display:block;color:var(--cinza);font-size:13px}
+.contatos strong{font:600 20px/1.3 "Space Grotesk",sans-serif;white-space:nowrap}
+.contatos .btn{justify-content:center}
+footer{padding:24px max(5vw,16px);border-top:1px solid #22263a;color:var(--cinza);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+@media(max-width:980px){.vitrine{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.servicos{grid-template-columns:1fr}.setores,.passos{grid-template-columns:repeat(2,minmax(0,1fr))}.passo::after{display:none}.serv{grid-template-columns:52px 1fr;column-gap:18px}.serv>*:not(svg){grid-column:2}.serv svg{grid-row:1/span 3}}
+@media(max-width:760px){.links{display:none}nav .btn{margin-left:auto}.caso,.fim .wrap{grid-template-columns:1fr}.caso:nth-child(even) .arte{order:0}}
+@media(max-width:600px){.vitrine{grid-template-columns:1fr;gap:28px}.setores,.passos{grid-template-columns:1fr}.serv{display:grid;grid-template-columns:1fr}.serv>*:not(svg){grid-column:auto}.serv svg{grid-row:auto}.cards{max-width:320px;margin-inline:auto}.arte{min-height:0}}
+@media(prefers-reduced-motion:reduce){.rastros span{animation:none;display:none}html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
 <body>
 
-<style>
-.top{background:var(--tinta);color:var(--gelo);padding:14px max(5vw,16px);border-bottom:1px solid #22263c}
-.top .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
-.marca b{font:700 21px "Space Grotesk",sans-serif;letter-spacing:-.02em}
-.prod{display:flex;align-items:center;gap:6px;font-size:13px;color:#b9bccb;padding-left:14px;border-left:1px solid #2c3049}
-.prod .logo-fluxo{height:30px;width:auto;aspect-ratio:500/152}
-.top nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
-.top nav a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:999px}
-.top nav a:hover{background:#1d2136}
-@media(max-width:600px){.top nav{margin-left:0;width:100%}.top nav a{padding:8px 10px}}
-</style>
-<header class="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 64 48">
+      <path d="M2 40h10M0 30h8M4 20h8" stroke="#C8FF2E" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+      <path d="M14 44 26 4h9L23 44z" fill="#C8FF2E"/><path d="M23 44 35 4h3L26 44z" fill="#8fb81f"/>
+      <path d="M30 44 42 4h9L39 44z" fill="#C8FF2E"/><path d="M39 44 51 4h3L42 44z" fill="#8fb81f"/>
+      <path d="M46 44 58 4h5L51 44z" fill="#6C4CFF"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav aria-label="Principal">
   <div class="wrap">
-    <a class="marca" href="#inicio" aria-label="Chaves da Costa, início">
-      <img src="simbolo-chaves.svg" width="60" height="41" alt="">
-      <b>Chaves da Costa</b>
+    <a class="marca" href="#inicio" aria-label="Fluxo Digital, início">
+      <svg width="44" height="34"><use href="#logo"/></svg>
+      <span><b>Flu<i>x</i>o</b><small>DIGITAL</small></span>
     </a>
-    <span class="prod">um produto <svg xmlns="http://www.w3.org/2000/svg" viewBox="14 14 500 152" class="logo-fluxo" role="img" aria-label="Fluxo Digital"><defs><linearGradient id="fxal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4FFC9"/><stop offset=".4" stop-color="#C8FF2E"/><stop offset="1" stop-color="#8FCF00"/></linearGradient><linearGradient id="fxav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9BCFF"/><stop offset=".4" stop-color="#7C5DFF"/><stop offset="1" stop-color="#4B2BD6"/></linearGradient></defs>
-<g transform="translate(42 0) skewX(-18)">
-<rect x="50" y="33" width="9" height="4" rx="2" fill="#C8FF2E" opacity=".22"/><rect x="66" y="33" width="16" height="4" rx="2" fill="#C8FF2E" opacity=".45"/>
-<rect x="98" y="30" width="70" height="30" rx="15" fill="#4D7400"/><rect x="96.5" y="27.5" width="70" height="30" rx="15" fill="#5E8C00"/><rect x="95" y="25" width="70" height="30" rx="15" fill="#6EA200"/><rect x="93.5" y="22.5" width="70" height="30" rx="15" fill="#7FB800"/>
-<rect x="92" y="20" width="70" height="30" rx="15" fill="url(#fxal)"/><rect x="104" y="25" width="35" height="5" rx="2.5" fill="#FFFFFF" opacity=".6"/>
-<rect x="34" y="77" width="9" height="4" rx="2" fill="#C8FF2E" opacity=".22"/><rect x="50" y="77" width="16" height="4" rx="2" fill="#C8FF2E" opacity=".45"/>
-<rect x="82" y="74" width="96" height="30" rx="15" fill="#4D7400"/><rect x="80.5" y="71.5" width="96" height="30" rx="15" fill="#5E8C00"/><rect x="79" y="69" width="96" height="30" rx="15" fill="#6EA200"/><rect x="77.5" y="66.5" width="96" height="30" rx="15" fill="#7FB800"/>
-<rect x="76" y="64" width="96" height="30" rx="15" fill="url(#fxal)"/><rect x="88" y="69" width="48" height="5" rx="2.5" fill="#FFFFFF" opacity=".6"/>
-<rect x="18" y="121" width="9" height="4" rx="2" fill="#7C5DFF" opacity=".3"/><rect x="34" y="121" width="16" height="4" rx="2" fill="#7C5DFF" opacity=".6"/>
-<rect x="66" y="118" width="122" height="30" rx="15" fill="#200D6C"/><rect x="64.5" y="115.5" width="122" height="30" rx="15" fill="#2A1386"/><rect x="63" y="113" width="122" height="30" rx="15" fill="#34199F"/><rect x="61.5" y="110.5" width="122" height="30" rx="15" fill="#3F22B8"/>
-<rect x="60" y="108" width="122" height="30" rx="15" fill="url(#fxav)"/><rect x="72" y="113" width="61" height="5" rx="2.5" fill="#FFFFFF" opacity=".5"/>
-</g><text x="226" y="118" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="112" letter-spacing="-4"><tspan fill="none">Flu</tspan><tspan fill="#5E8C00">x</tspan><tspan fill="none">o</tspan></text><text x="224" y="115" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="112" letter-spacing="-4"><tspan fill="none">Flu</tspan><tspan fill="#7FB800">x</tspan><tspan fill="none">o</tspan></text><text x="222" y="112" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="112" letter-spacing="-4"><tspan fill="#F4F3EE">Flu</tspan><tspan fill="#C8FF2E">x</tspan><tspan fill="#F4F3EE">o</tspan></text><text x="226" y="154" font-family="Space Grotesk, Arial, sans-serif" font-weight="500" font-size="27" letter-spacing="16" fill="#A08CFF">DIGITAL</text></svg></span>
-    <nav aria-label="Seções"><a href="#imoveis">Imóveis</a><a href="#anunciar">Anunciar</a><a href="#seguranca">Segurança</a></nav>
+    <div class="links">
+      <a href="#servicos">Serviços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#como">Como trabalho</a>
+      <a href="#contato">Contato</a>
+    </div>
+    <a class="btn" href="https://wa.me/5522998968443?text=Ol%C3%A1%20Fabiano!%20Vi%20o%20portf%C3%B3lio%20da%20Fluxo%20Digital%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Falar com Vendas</a>
+  </div>
+</nav>
+
+<header class="hero band" id="inicio">
+  <div class="rastros" id="rastros" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>Apps, sites e redes sociais feitos para o seu negócio <span>andar.</span></h1>
+    <p class="sub">A Fluxo Digital cria sistemas, aplicativos, sites e conteúdo sob medida para empresas de saúde, indústria, logística e comércio. Por trás de cada projeto, mais de 20 anos de experiência com sistemas de gestão ERP.</p>
+    <div class="acoes">
+      <a class="btn" href="#portfolio">Ver trabalhos</a>
+      <a class="btn sec" href="#contato">Pedir orçamento</a>
+    </div>
+
+    <div class="vitrine" aria-label="Amostra dos trabalhos">
+      <figure>
+        <div class="foto-real"><img src="fichas.jpg" alt="Sistema de fichas de cadastro aberto no notebook da clínica" width="1080" height="850"><span class="selo">Em uso na clínica</span></div>
+        <figcaption>Sistema para clínica</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="app.jpg" alt="Tela inicial do app Recuper-Ação com frase do dia e tempo limpo" width="540" height="965"></div>
+        <figcaption>App de recuperação com IA</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="livro.jpg" alt="Página do livro Para Além do Vício aberta no celular" width="540" height="880"></div>
+        <figcaption>Landing page de livro</figcaption>
+      </figure>
+      <figure>
+        <div class="feed" aria-hidden="true">
+          <div class="mini m1"><small>01/06</small><b>Sua empresa ainda vive de papel?</b></div>
+          <div class="mini m2"><small>02/06</small><b>Apps e sistemas</b></div>
+          <div class="mini m3"><small>06/06</small><b>Gostou? <em>Vem com a gente.</em></b></div>
+        </div>
+        <figcaption>Carrosséis para Instagram</figcaption>
+      </figure>
+    </div>
   </div>
 </header>
 
-<style>
-.hero{background:var(--tinta);color:var(--gelo)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(34px,4.6vw,52px)}
-.hero h1 span{color:var(--lima)}
-.hero p{color:#c9ccd8;font-size:17px;max-width:34em;margin:16px 0 24px}
-.busca{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;background:#161a2e;border:1px solid #2a2e47;border-radius:20px;padding:12px}
-.busca label{display:grid;gap:4px;font-size:13px;color:#b9bccb}
-.busca select{font:16px Inter,sans-serif;min-height:46px;border-radius:12px;border:1px solid #33385a;background:#0f1222;color:var(--gelo);padding:0 10px}
-.busca .btn{grid-column:1/-1}
-.cena{position:relative;aspect-ratio:5/4;border-radius:28px;overflow:hidden;background:#151935}
-.cena svg{position:absolute;inset:0;width:100%;height:100%}
-.selo{font-size:13px;color:#9a9db0;margin-top:12px}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.cena{aspect-ratio:16/9;order:-1}}
-@media(max-width:600px){.busca{grid-template-columns:1fr 1fr}.busca label:first-child{grid-column:1/-1}}
-</style>
-<section class="hero band" id="inicio">
+<section class="band claro" id="servicos">
   <div class="wrap">
-    <div>
-      <h1>Imóveis do litoral, <span>direto com quem anuncia.</span></h1>
-      <p>Temporada, aluguel e venda de Macaé à Região dos Lagos. Sem comissão e sem intermediário: você fala com o dono ou a imobiliária pelo WhatsApp.</p>
-      <form class="busca" id="busca">
-        <label>O que procura<select id="b-fin"><option value="">Tudo</option><option value="temporada">Temporada</option><option value="aluguel">Aluguel</option><option value="venda">Comprar</option></select></label>
-        <label>Cidade<select id="b-cid"><option value="">Todas</option></select></label>
-        <label>Quartos<select id="b-qua"><option value="0">Qualquer</option><option value="1">1 ou mais</option><option value="2">2 ou mais</option><option value="3">3 ou mais</option></select></label>
-        <button class="btn lima" type="submit">Ver imóveis</button>
-      </form>
+    <div class="titulo">
+      <h2>O que a Fluxo Digital faz</h2>
+      <p class="sub">Três frentes que podem andar juntas ou separadas. O formato de cada entrega segue a necessidade da sua empresa, não um pacote pronto.</p>
     </div>
-    <div class="cena" aria-hidden="true">
-      <svg viewBox="0 0 600 480" preserveAspectRatio="xMidYMax slice">
-        <defs>
-          <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2370"/><stop offset="1" stop-color="#6C4CFF"/></linearGradient>
-          <linearGradient id="mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a6b"/><stop offset="1" stop-color="#0D0F1C"/></linearGradient>
-          <linearGradient id="tag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8ff5c"/><stop offset="1" stop-color="#a9de10"/></linearGradient>
-        </defs>
-        <rect width="600" height="480" fill="url(#ceu)"/>
-        <circle cx="430" cy="150" r="70" fill="#C8FF2E" opacity=".9"/>
-        <path d="M0 230 Q120 200 230 222 T470 214 T600 222 V300 H0Z" fill="#3a2f8f"/>
-        <g id="casas"></g>
-        <rect y="300" width="600" height="180" fill="url(#mar)"/>
-        <g id="ondas" stroke="#6C4CFF" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55"></g>
-        <g transform="translate(150 40) rotate(-12)">
-          <path d="M0 0 V70" stroke="#F4F3EE" stroke-width="3"/>
-          <circle cx="0" cy="88" r="20" fill="none" stroke="#F4F3EE" stroke-width="5"/>
-          <path d="M-62 110 h124 l24 40 v120 a14 14 0 0 1-14 14 h-144 a14 14 0 0 1-14-14 v-120z" fill="#0a0c18" opacity=".35" transform="translate(10 10)"/>
-          <path d="M-62 110 h124 l24 40 v120 a14 14 0 0 1-14 14 h-144 a14 14 0 0 1-14-14 v-120z" fill="url(#tag)"/>
-          <circle cx="0" cy="134" r="9" fill="#2a2370"/>
-          <text x="0" y="196" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="26" fill="#0D0F1C">Chaves</text>
-          <text x="0" y="224" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="26" fill="#0D0F1C">da Costa</text>
-          <text x="0" y="262" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="14" fill="#2a2370">Macaé · Lagos</text>
-        </g>
-      </svg>
+    <div class="servicos">
+      <article class="serv">
+        <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="4" y="8" width="44" height="30" rx="5" fill="#0D0F1C"/><rect x="9" y="13" width="16" height="4" rx="2" fill="#C8FF2E"/><rect x="9" y="21" width="30" height="3" rx="1.5" fill="#5A5D6B"/><rect x="9" y="27" width="22" height="3" rx="1.5" fill="#5A5D6B"/><path d="M18 44h16" stroke="#0D0F1C" stroke-width="4" stroke-linecap="round"/><rect x="36" y="22" width="12" height="22" rx="3" fill="#6C4CFF"/></svg>
+        <h3>Aplicativos e sistemas</h3>
+        <p class="sub">Para trocar papel, planilha e retrabalho por um sistema que faz o serviço.</p>
+        <ul>
+          <li>Offline, só nos computadores da empresa, sem mensalidade de servidor</li>
+          <li>Online, com login, níveis de acesso e dados na nuvem</li>
+          <li>Versão para celular quando fizer sentido</li>
+          <li>Geração de fichas, relatórios, Word e PDF</li>
+        </ul>
+      </article>
+      <article class="serv">
+        <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="4" y="6" width="44" height="40" rx="6" fill="#0D0F1C"/><circle cx="11" cy="12" r="2" fill="#5A5D6B"/><circle cx="17" cy="12" r="2" fill="#5A5D6B"/><rect x="10" y="20" width="22" height="5" rx="2" fill="#F4F3EE"/><rect x="10" y="29" width="16" height="3" rx="1.5" fill="#5A5D6B"/><rect x="10" y="36" width="14" height="5" rx="2.5" fill="#C8FF2E"/><rect x="34" y="20" width="9" height="21" rx="2" fill="#6C4CFF"/></svg>
+        <h3>Sites e landing pages</h3>
+        <p class="sub">Para quem precisa ser encontrado e transformar visita em contato.</p>
+        <ul>
+          <li>Página única de divulgação ou site completo</li>
+          <li>Botão de WhatsApp com mensagem pronta</li>
+          <li>Formulário de orçamento, agenda e mapa</li>
+          <li>Funciona bem no celular</li>
+        </ul>
+      </article>
+      <article class="serv">
+        <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="16" y="4" width="30" height="30" rx="5" fill="#6C4CFF" transform="rotate(8 31 19)"/><rect x="6" y="14" width="30" height="30" rx="5" fill="#0D0F1C"/><rect x="11" y="20" width="18" height="4" rx="2" fill="#C8FF2E"/><rect x="11" y="28" width="14" height="3" rx="1.5" fill="#5A5D6B"/><rect x="11" y="34" width="10" height="3" rx="1.5" fill="#5A5D6B"/></svg>
+        <h3>Redes sociais</h3>
+        <p class="sub">Para manter o perfil ativo, com a cara da sua marca.</p>
+        <ul>
+          <li>Carrosséis, posts e roteiros de vídeos curtos</li>
+          <li>Identidade visual aplicada em cada peça</li>
+          <li>Textos curtos que não cortam na tela</li>
+          <li>Criação e, se quiser, agendamento das postagens</li>
+        </ul>
+      </article>
     </div>
   </div>
 </section>
 
-<style>
-.lista h2{font-size:clamp(30px,3.4vw,40px)}
-.cab{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
-.cab p{margin:6px 0 0;color:var(--mute)}
-.tabs{display:flex;gap:6px;flex-wrap:wrap}
-.tab{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
-.tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.card .foto{aspect-ratio:400/260;position:relative;display:block}
-.card .foto svg,.card .foto img{width:100%;height:100%;display:block;object-fit:cover}
-.etq{position:absolute;left:12px;top:12px;font:600 13px Inter,sans-serif;padding:5px 10px;border-radius:999px}
-.e-temporada{background:var(--lima);color:var(--tinta)}.e-aluguel{background:#6C4CFF;color:#fff}.e-venda{background:var(--tinta);color:var(--gelo)}
-.card .txt{padding:14px 16px 16px;display:grid;gap:6px;flex:1}
-.preco{font:700 22px "Space Grotesk",sans-serif;white-space:nowrap}.preco small{font:500 14px Inter,sans-serif;color:var(--mute)}
-.card h3{font:600 17px/1.3 Inter,sans-serif;letter-spacing:0}
-.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}
-.loc,.specs{color:var(--mute);font-size:14px}
-.specs{display:flex;gap:12px;flex-wrap:wrap}.specs span{white-space:nowrap}
-.ver{color:var(--vio);font-weight:600;font-size:13px}
-.card .acoes{display:flex;gap:8px;margin-top:auto;padding-top:8px}
-.card .acoes .btn{flex:1;min-height:44px;font-size:15px;padding:0 12px}
-.zap{background:#1faa59;color:#fff}.zap:hover{background:#178f4a}
-.linha{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.vazio{padding:40px;text-align:center;border:1px dashed var(--line);border-radius:22px;color:var(--mute)}
-.aviso{font-size:13px;color:var(--mute);margin-top:14px}
-</style>
-<section class="lista band" id="imoveis">
+<section class="band dif" id="diferencial">
   <div class="wrap">
-    <div class="cab">
-      <div><h2>Imóveis anunciados</h2><p id="conta">Carregando anúncios…</p></div>
-      <div class="tabs" role="group" aria-label="Filtrar por finalidade">
-        <button class="tab" data-f="" aria-pressed="true">Todos</button>
-        <button class="tab" data-f="temporada" aria-pressed="false">Temporada</button>
-        <button class="tab" data-f="aluguel" aria-pressed="false">Aluguel</button>
-        <button class="tab" data-f="venda" aria-pressed="false">Venda</button>
+    <div class="dif-grid">
+      <div>
+        <span class="tag">O diferencial</span>
+        <h2 style="margin-top:16px">Antes de programar, eu entendo o seu <span>negócio.</span></h2>
+        <p class="sub" style="margin-top:18px">Muita gente sabe programar. Poucos sabem como uma empresa funciona por dentro. Há mais de 20 anos eu trabalho com sistemas de gestão ERP em diversas áreas: financeiro, faturamento, contratos, convênios, estoque e administrativo.</p>
+        <p class="sub" style="margin-top:12px">Por isso, eu não começo pelo código. Começo pelo seu processo: onde o dinheiro entra, onde ele se perde, o que trava a sua equipe e o que o relatório precisa mostrar no fim do mês.</p>
+      </div>
+      <div class="dif-num">
+        <div class="big">20<em>+</em></div>
+        <p>anos dentro de sistemas de gestão ERP</p>
+        <ul>
+          <li>Falo a língua do seu negócio, não só a da programação</li>
+          <li>Antecipo problemas que só aparecem com meses de uso</li>
+          <li>Relatórios que ajudam a decidir, não dados soltos</li>
+          <li>Sistema pensado para quem vai usar no dia a dia</li>
+        </ul>
       </div>
     </div>
-    <div class="grade" id="grade"></div>
-    <p class="aviso" id="aviso-ex" hidden>Os anúncios desta página são exemplos, para mostrar como o site vai ficar.</p>
   </div>
 </section>
 
-<style>
-.det{position:fixed;inset:0;z-index:20;background:rgba(8,10,20,.72);display:grid;place-items:start center;overflow-y:auto;padding:24px 16px}
-.det[hidden]{display:none}
-.painel{background:var(--bg);color:var(--ink);width:min(980px,100%);border-radius:26px;overflow:hidden;position:relative}
-.fechar{position:absolute;right:12px;top:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:var(--tinta);color:var(--gelo);font-size:22px;cursor:pointer}
-.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.gal::-webkit-scrollbar{display:none}
-.gal>*{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:16/9}
-.gal svg,.gal img{width:100%;height:100%;display:block;object-fit:cover}
-.galnav{display:flex;justify-content:center;gap:8px;padding:10px}
-.galnav button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
-.dcorpo{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;padding:8px clamp(16px,3vw,32px) 32px}
-.dcorpo h2{font-size:clamp(26px,3vw,34px);margin:8px 0}
-.dados{display:grid;grid-template-columns:repeat(auto-fit,minmax(7em,1fr));gap:8px;margin:16px 0}
-.dados div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
-.dados b{display:block;font:700 19px "Space Grotesk",sans-serif}.dados span{font-size:13px;color:var(--mute)}
-.itens{display:flex;gap:6px;flex-wrap:wrap;padding:0;list-style:none}
-.itens li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
-.lado{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;display:grid;gap:12px;align-self:start}
-.lado .preco{font-size:30px}
-.alerta{background:light-dark(#f2f7dc,#1d2410);border:1px solid light-dark(#cfe58a,#3d4d16);border-radius:14px;padding:12px;font-size:14px}
-.peq{font-size:13px;color:var(--mute)}
-@media(max-width:760px){.dcorpo{grid-template-columns:1fr}.det{padding:0}.painel{border-radius:0;min-height:100%}}
-</style>
-<div class="det" id="det" hidden role="dialog" aria-modal="true" aria-labelledby="d-tit">
-  <div class="painel">
-    <button class="fechar" id="fechar" aria-label="Fechar">×</button>
-    <div class="gal" id="gal" tabindex="0" aria-label="Fotos do imóvel"></div>
-    <div class="galnav"><button id="ant">Foto anterior</button><button id="prox">Próxima foto</button></div>
-    <div class="dcorpo" id="dcorpo"></div>
-  </div>
-</div>
-
-<style>
-.anun{background:var(--lima);color:var(--tinta)}
-.anun .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-.anun h2{font-size:clamp(30px,3.6vw,44px)}
-.passos{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
-.passos li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
-.passos svg{width:44px;height:44px}
-.passos b{display:block;font-size:17px}
-.plano{background:var(--tinta);color:var(--gelo);border-radius:26px;padding:24px;display:grid;gap:12px}
-.plano .v{font:700 clamp(44px,6vw,60px)/1 "Space Grotesk",sans-serif;color:var(--lima)}
-.plano ul{margin:0;padding-left:18px;color:#c9ccd8}
-@media(max-width:760px){.anun .wrap{grid-template-columns:1fr}}
-</style>
-<section class="anun band" id="anunciar">
+<section class="band" id="portfolio">
   <div class="wrap">
-    <div>
-      <h2>Anuncie seu imóvel para quem procura no litoral</h2>
-      <ol class="passos">
-        <li><svg viewBox="0 0 44 44"><rect x="4" y="4" width="36" height="36" rx="12" fill="#0D0F1C"/><path d="M14 30l3-6a9 9 0 1 1 4 3z" fill="none" stroke="#C8FF2E" stroke-width="2.5" stroke-linejoin="round"/></svg><div><b>Mande os dados pelo WhatsApp</b>Fotos (de 5 a 20), descrição, valores, endereço e um documento seu.</div></li>
-        <li><svg viewBox="0 0 44 44"><rect x="4" y="4" width="36" height="36" rx="12" fill="#0D0F1C"/><path d="M13 22l6 6 12-13" fill="none" stroke="#C8FF2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Pague por Pix</b>Conferimos o anúncio e o pagamento antes de publicar.</div></li>
-        <li><svg viewBox="0 0 44 44"><rect x="4" y="4" width="36" height="36" rx="12" fill="#0D0F1C"/><circle cx="22" cy="22" r="8" fill="none" stroke="#C8FF2E" stroke-width="3"/><path d="M22 10v4M22 30v4M10 22h4M30 22h4" stroke="#C8FF2E" stroke-width="3" stroke-linecap="round"/></svg><div><b>Receba contatos direto</b>O interessado fala com você. Não cobramos comissão e não entramos na negociação.</div></li>
-      </ol>
+    <div class="titulo">
+      <h2>Trabalhos</h2>
+      <p class="sub">Projetos reais, em uso ou em teste. Nenhuma informação de paciente aparece aqui.</p>
     </div>
-    <div class="plano">
-      <span style="align-self:start;background:#6C4CFF;color:#fff;font-weight:700;padding:6px 14px;border-radius:999px">Estreia 11/12: os 5 primeiros anúncios ficam 30 dias grátis</span>
-      <span>Anúncio de pessoa física</span>
-      <span class="v">R$ 50</span>
-      <span>por 30 dias no ar</span>
-      <ul><li>Até 20 fotos</li><li>Botão de WhatsApp no anúncio</li><li>Renovação pelo mesmo valor</li></ul>
-      <a class="btn lima" id="btn-anunciar" href="https://wa.me/5522992157395">Quero anunciar</a>
-      <span class="peq" style="color:#9a9db0">Imobiliárias e corretores: fale com a gente sobre planos mensais.</span>
+
+    <div class="casos">
+      <article class="caso">
+        <div class="arte">
+          <div class="foto-real" style="max-width:520px;margin-inline:auto"><img src="fichas.jpg" alt="Sistema de fichas de cadastro em uso no notebook da clínica" width="1080" height="850" loading="lazy"><span class="selo">Foto real, em uso</span></div>
+        </div>
+        
+        <div class="texto">
+          <span class="tag">Sistema offline · Windows</span>
+          <h3>Fichas de cadastro para clínica</h3>
+          <p class="sub">A ficha do paciente era montada à mão a cada internação. O sistema junta os dados do cadastro e a foto e gera o documento pronto no papel timbrado.</p>
+          <ul>
+            <li>Ficha em Word e PDF no padrão da instituição</li>
+            <li>Foto recortada e logo como marca d'água automáticos</li>
+            <li>Dados guardados só no computador da clínica, de acordo com a LGPD</li>
+            <li>Pode ser adaptado para outras clínicas e empresas</li>
+          </ul>
+          <div class="meta"><span><b>Setor</b> saúde</span><span><b>Formato</b> app para computador</span></div>
+        </div>
+      </article>
+
+      <article class="caso">
+        <div class="arte">
+          <div class="dupla"><div class="phone"><img src="app.jpg" alt="App Recuper-Ação: frase do dia, contador de tempo limpo e chaveiros conquistados" width="540" height="965" loading="lazy"></div><div class="phone"><img src="anny.jpg" alt="Conversa com a Anny, a assistente de inteligência artificial do app, com o botão Preciso de ajuda agora" width="540" height="965" loading="lazy"></div></div>
+        </div>
+        
+        <div class="texto">
+          <span class="tag v">Em fase de testes</span>
+          <h3>Recuper-Ação, app de recuperação</h3>
+          <p class="sub">Aplicativo para quem saiu da internação por dependência química. Ajuda a manter a rotina de recuperação e a não ficar sozinho nos momentos difíceis.</p>
+          <ul>
+            <li>Diário da sobriedade com tempo limpo em anos, meses e dias</li>
+            <li>Frase de recuperação diferente a cada dia</li>
+            <li>Anny, assistente de inteligência artificial com protocolo de crise</li>
+            <li>Conversas guardadas só no celular da pessoa</li>
+          </ul>
+          <div class="meta"><span><b>Setor</b> saúde</span><span><b>Formato</b> Android e iPhone</span></div>
+        </div>
+      </article>
+
+      <article class="caso">
+        <div class="arte">
+          <div class="phone g"><img src="livro.jpg" alt="Landing page do livro Para Além do Vício no celular" width="540" height="880" loading="lazy"></div>
+        </div>
+        
+        <div class="texto">
+          <span class="tag">Landing page</span>
+          <h3>Página de divulgação de livro</h3>
+          <p class="sub">Uma página para apresentar o livro, reunir os conteúdos do autor e levar o leitor direto para a compra.</p>
+          <ul>
+            <li>Identidade visual do autor aplicada em toda a página</li>
+            <li>Botão direto para a loja na Amazon</li>
+            <li>Espaço para publicar conteúdos e novidades</li>
+            <li>Pensada primeiro para o celular</li>
+          </ul>
+          <div class="meta"><span><b>Setor</b> editorial</span><span><b>Formato</b> site de uma página</span></div>
+        </div>
+      </article>
+
+      <article class="caso">
+        <div class="arte">
+          <div class="feed" style="max-width:420px;margin-inline:auto;height:270px" aria-hidden="true">
+          <div class="mini m1"><small>01/06</small><b>Sua empresa ainda vive de papel?</b></div>
+          <div class="mini m2"><small>02/06</small><b>Apps e sistemas</b></div>
+          <div class="mini m3"><small>06/06</small><b>Gostou? <em>Vem com a gente.</em></b></div>
+        </div>
+        </div>
+        
+        <div class="texto">
+          <span class="tag v">Redes sociais</span>
+          <h3>Carrosséis para Instagram</h3>
+          <p class="sub">Carrosséis para perfis de conteúdo e para empresas, como o lançamento da própria Fluxo Digital, além de modelos prontos para outros profissionais.</p>
+          <ul>
+            <li>Identidade fixa: paleta, fontes e símbolo da marca</li>
+            <li>Roteiro em sequência, com gancho no primeiro slide</li>
+            <li>Último slide com chamada para seguir, curtir e compartilhar</li>
+            <li>Entrega em imagens numeradas e legenda pronta</li>
+          </ul>
+          <div class="meta"><span><b>Setor</b> saúde e serviços</span><span><b>Formato</b> posts 1080 x 1080</span></div>
+        </div>
+      </article>
+    </div>
+    <p class="aviso">Prints e fotos reais. No app Recuper-Ação, nome e datas são de demonstração.</p>
+  </div>
+</section>
+
+<section class="band claro" id="como">
+  <div class="wrap">
+    <div class="titulo">
+      <h2>Para quem a Fluxo Digital trabalha</h2>
+      <p class="sub">Experiência prática dentro de empresas, não só na tela. Por isso o projeto parte da rotina real de quem vai usar.</p>
+    </div>
+    <div class="setores">
+      <div class="setor"><h3>Saúde</h3><p>Clínicas, consultórios e profissionais: cadastros, fichas, documentos e divulgação.</p></div>
+      <div class="setor"><h3>Indústria</h3><p>Petróleo e gás e outras áreas: controles, formulários e relatórios internos.</p></div>
+      <div class="setor"><h3>Logística</h3><p>Acompanhamento de entregas, estoque e rotinas de equipe.</p></div>
+      <div class="setor"><h3>Comércio</h3><p>Sites, catálogos, atendimento por WhatsApp e redes sociais.</p></div>
+    </div>
+
+    <div class="passos">
+      <div class="passo"><h3>Conversa e questionário</h3><p>Você responde um questionário simples, por texto ou áudio, sobre a empresa e o que precisa.</p></div>
+      <div class="passo"><h3>Resumo e proposta</h3><p>Você recebe o resumo do projeto para conferir e, depois, a proposta com escopo, prazo e valor.</p></div>
+      <div class="passo"><h3>Criação com aprovação</h3><p>Cada etapa é mostrada para você aprovar antes de seguir. Nada fica pronto sem o seu ok.</p></div>
+      <div class="passo"><h3>Entrega e suporte</h3><p>Instalação ou publicação, guia de uso e suporte mensal para ajustes e dúvidas.</p></div>
     </div>
   </div>
 </section>
 
-<style>
-.seg .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px)}
-.seg h2{font-size:clamp(28px,3.2vw,38px)}
-.seg p{color:var(--mute)}
-.dicas{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.dicas li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
-.dicas b{display:block;margin-bottom:4px}
-@media(max-width:760px){.seg .wrap,.dicas{grid-template-columns:1fr}}
-</style>
-<section class="seg band" id="seguranca">
+<section class="band fim" id="contato">
   <div class="wrap">
-    <div><h2>Alugue sem cair em golpe</h2><p>O golpe mais comum na temporada é o falso anúncio que pede sinal por Pix. Antes de pagar, siga estes cuidados.</p></div>
-    <ul class="dicas">
-      <li><b>Prefira anunciantes verificados</b>O selo mostra que conferimos o documento e a ligação da pessoa com o imóvel.</li>
-      <li><b>Desconfie de preço muito baixo</b>Valor bem abaixo dos vizinhos e pressa para fechar são sinais de alerta.</li>
-      <li><b>Confira quem recebe o Pix</b>O nome da conta deve ser o do anunciante. Peça contrato ou recibo por escrito.</li>
-      <li><b>Peça vídeo ou visita</b>Uma chamada de vídeo mostrando o imóvel já afasta a maioria dos golpistas.</li>
-    </ul>
+    <div>
+      <h2>Tem uma ideia ou um problema para <span>resolver?</span></h2>
+      <p class="sub" style="margin-top:16px">Conte em poucas palavras o que você precisa. A primeira conversa e o questionário são sem compromisso.</p>
+    </div>
+    <div class="contatos">
+      <div><small>Departamento de Vendas · Fabiano Freitas</small><strong>(22) 99896-8443</strong></div>
+      <div><small>Responsável técnico · Felipe Marques</small><strong>(22) 99215-7395</strong></div>
+      <div><small>E-mail</small><strong style="white-space:normal;overflow-wrap:anywhere"><a href="mailto:projetos.fluxodigital@gmail.com" style="text-decoration:none">projetos.fluxodigital@gmail.com</a></strong></div>
+      <div><small>Instagram</small><strong><a href="https://www.instagram.com/fluxodigital.projetos/" target="_blank" rel="noopener" style="text-decoration:none;color:var(--limao)">@fluxodigital.projetos</a></strong></div>
+      <a class="btn" href="https://wa.me/5522998968443?text=Ol%C3%A1%20Fabiano!%20Vi%20o%20portf%C3%B3lio%20da%20Fluxo%20Digital%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento com Vendas</a>
+    </div>
   </div>
 </section>
 
-<style>
-.rodape{background:var(--tinta);color:#c9ccd8;font-size:15px}
-.rodape .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:28px}
-.rodape h3{color:var(--gelo);font-size:18px;margin-bottom:10px}
-.rodape p{margin:6px 0}
-.fluxo{display:flex;align-items:center;gap:10px;color:var(--gelo)}
-.fluxo .logo-fluxo{height:46px;width:auto;aspect-ratio:500/152}
-.leg{grid-column:1/-1;border-top:1px solid #22263c;padding-top:16px;font-size:13px;color:#8e91a3}
-@media(max-width:760px){.rodape .wrap{grid-template-columns:1fr}}
-</style>
-<footer class="rodape band">
+<footer>
   <div class="wrap">
-    <div>
-      <div class="fluxo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14 14 500 152" class="logo-fluxo" role="img" aria-label="Fluxo Digital"><defs><linearGradient id="fxbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4FFC9"/><stop offset=".4" stop-color="#C8FF2E"/><stop offset="1" stop-color="#8FCF00"/></linearGradient><linearGradient id="fxbv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9BCFF"/><stop offset=".4" stop-color="#7C5DFF"/><stop offset="1" stop-color="#4B2BD6"/></linearGradient></defs>
-<g transform="translate(42 0) skewX(-18)">
-<rect x="50" y="33" width="9" height="4" rx="2" fill="#C8FF2E" opacity=".22"/><rect x="66" y="33" width="16" height="4" rx="2" fill="#C8FF2E" opacity=".45"/>
-<rect x="98" y="30" width="70" height="30" rx="15" fill="#4D7400"/><rect x="96.5" y="27.5" width="70" height="30" rx="15" fill="#5E8C00"/><rect x="95" y="25" width="70" height="30" rx="15" fill="#6EA200"/><rect x="93.5" y="22.5" width="70" height="30" rx="15" fill="#7FB800"/>
-<rect x="92" y="20" width="70" height="30" rx="15" fill="url(#fxbl)"/><rect x="104" y="25" width="35" height="5" rx="2.5" fill="#FFFFFF" opacity=".6"/>
-<rect x="34" y="77" width="9" height="4" rx="2" fill="#C8FF2E" opacity=".22"/><rect x="50" y="77" width="16" height="4" rx="2" fill="#C8FF2E" opacity=".45"/>
-<rect x="82" y="74" width="96" height="30" rx="15" fill="#4D7400"/><rect x="80.5" y="71.5" width="96" height="30" rx="15" fill="#5E8C00"/><rect x="79" y="69" width="96" height="30" rx="15" fill="#6EA200"/><rect x="77.5" y="66.5" width="96" height="30" rx="15" fill="#7FB800"/>
-<rect x="76" y="64" width="96" height="30" rx="15" fill="url(#fxbl)"/><rect x="88" y="69" width="48" height="5" rx="2.5" fill="#FFFFFF" opacity=".6"/>
-<rect x="18" y="121" width="9" height="4" rx="2" fill="#7C5DFF" opacity=".3"/><rect x="34" y="121" width="16" height="4" rx="2" fill="#7C5DFF" opacity=".6"/>
-<rect x="66" y="118" width="122" height="30" rx="15" fill="#200D6C"/><rect x="64.5" y="115.5" width="122" height="30" rx="15" fill="#2A1386"/><rect x="63" y="113" width="122" height="30" rx="15" fill="#34199F"/><rect x="61.5" y="110.5" width="122" height="30" rx="15" fill="#3F22B8"/>
-<rect x="60" y="108" width="122" height="30" rx="15" fill="url(#fxbv)"/><rect x="72" y="113" width="61" height="5" rx="2.5" fill="#FFFFFF" opacity=".5"/>
-</g><text x="226" y="118" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="112" letter-spacing="-4"><tspan fill="none">Flu</tspan><tspan fill="#5E8C00">x</tspan><tspan fill="none">o</tspan></text><text x="224" y="115" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="112" letter-spacing="-4"><tspan fill="none">Flu</tspan><tspan fill="#7FB800">x</tspan><tspan fill="none">o</tspan></text><text x="222" y="112" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="112" letter-spacing="-4"><tspan fill="#F4F3EE">Flu</tspan><tspan fill="#C8FF2E">x</tspan><tspan fill="#F4F3EE">o</tspan></text><text x="226" y="154" font-family="Space Grotesk, Arial, sans-serif" font-weight="500" font-size="27" letter-spacing="16" fill="#A08CFF">DIGITAL</text></svg><span>Um produto Fluxo Digital</span></div>
-      <p style="margin-top:12px">Chaves da Costa é um site de anúncios de imóveis de Macaé e da Região dos Lagos.</p>
-    </div>
-    <div>
-      <h3>Contato</h3>
-      <p>WhatsApp: (22) 99215-7395</p>
-      <p>E-mail: projetos.fluxodigital@gmail.com</p>
-      <p>Instagram: <a href="https://instagram.com/chavesdacosta.imoveis">@chavesdacosta.imoveis</a></p>
-      <p>Fluxo Digital: @fluxodigital.projetos</p>
-      <p><a href="https://fluxoprojetos.github.io">fluxoprojetos.github.io</a></p>
-    </div>
-    <div>
-      <h3>Cidades</h3>
-      <p>Macaé, Rio das Ostras, Casimiro de Abreu, Cabo Frio, Búzios, Arraial do Cabo, São Pedro da Aldeia, Iguaba Grande, Araruama e Saquarema</p>
-    </div>
-    <p class="leg">O Chaves da Costa só divulga anúncios. Não intermediamos negociações, não cobramos comissão e não garantimos os imóveis anunciados. Confira o imóvel e o anunciante antes de pagar qualquer valor. Anúncios denunciados podem ser retirados do ar.</p>
+    <span class="marca"><svg width="36" height="28" aria-hidden="true"><use href="#logo"/></svg><span><b style="font-size:18px">Flu<i>x</i>o</b><small>DIGITAL</small></span></span>
+    <span>Felipe Marques · Macaé, RJ · Atendimento em todo o Brasil · Vendas: Fabiano Freitas (22) 99896-8443 · <a href="https://www.instagram.com/fluxodigital.projetos/" target="_blank" rel="noopener">@fluxodigital.projetos</a></span>
   </div>
 </footer>
 
-<script src="imoveis.js"></script>
 <script>
 {
-const ZAP = "5522992157395";
-const todos = Array.isArray(window.IMOVEIS) ? window.IMOVEIS : [];
-const hoje = new Date(); const hojeStr = [hoje.getFullYear(), String(hoje.getMonth()+1).padStart(2,"0"), String(hoje.getDate()).padStart(2,"0")].join("-");
-const ativos = todos.filter(i => !i.vence || i.vence >= hojeStr);
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const brl = v => Number(v).toLocaleString("pt-BR", {style:"currency", currency:"BRL", maximumFractionDigits:0});
-const nomeFin = {temporada:"Temporada", aluguel:"Aluguel", venda:"Venda"};
-const filtro = {fin:"", cid:"", qua:0};
-
-/* cena do topo: casas na orla e ondas */
-const casas = document.getElementById("casas");
-let s = 7; const rnd = () => (s = s*16807 % 2147483647) / 2147483647;
-let x = -10, html = "";
-while (x < 600) {
-  const w = 34 + rnd()*30, h = 28 + rnd()*46, y = 300 - h, cor = rnd() > .5 ? "#F4F3EE" : "#d9d6ff";
-  html += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${cor}"/><rect x="${x}" y="${y}" width="${w*.28}" height="${h}" fill="#000" opacity=".12"/>`;
-  html += `<path d="M${x-4} ${y} L${x+w/2} ${y-16-rnd()*10} L${x+w+4} ${y}Z" fill="${rnd()>.5?"#6C4CFF":"#0D0F1C"}"/>`;
-  for (let j = 0; j < Math.floor(h/18); j++) html += `<rect x="${x+w*.55}" y="${y+8+j*16}" width="7" height="8" fill="#C8FF2E" opacity=".85"/>`;
-  x += w + 8 + rnd()*18;
-}
-casas.innerHTML = html;
-document.getElementById("ondas").innerHTML = [330,370,410,450].map((y,k) => `<path d="M${-40+k*25} ${y} q30 -12 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/>`).join("");
-
-/* ilustração para anúncio sem foto */
-function ilu(im, v) {
-  const id = "g" + im.id + "-" + v;
-  const ceus = {temporada:["#ffd36e","#ff9a6b"], aluguel:["#a99bff","#6C4CFF"], venda:["#9fd6ff","#4f8cff"]};
-  const [c1, c2] = v === 2 ? ["#2a2370","#6C4CFF"] : (ceus[im.finalidade] || ceus.venda);
-  let corpo;
-  if (im.tipo === "Apartamento") {
-    corpo = `<rect x="140" y="${60+v*6}" width="120" height="${170-v*6}" fill="#F4F3EE"/><rect x="140" y="${60+v*6}" width="34" height="${170-v*6}" fill="#000" opacity=".1"/>` +
-      Array.from({length:5},(_, r) => [0,1,2].map(c => `<rect x="${158+c*32}" y="${74+v*6+r*30}" width="18" height="16" fill="${v===2?"#C8FF2E":"#2a2370"}" opacity=".85"/>`).join("")).join("");
-  } else if (im.tipo === "Kitnet") {
-    corpo = `<rect x="150" y="130" width="110" height="100" fill="#F4F3EE"/><rect x="150" y="130" width="30" height="100" fill="#000" opacity=".1"/><rect x="200" y="160" width="36" height="30" fill="${v===2?"#C8FF2E":"#2a2370"}"/><rect x="146" y="120" width="118" height="12" fill="#0D0F1C"/>`;
-  } else {
-    corpo = `<rect x="110" y="140" width="180" height="90" fill="#F4F3EE"/><rect x="110" y="140" width="46" height="90" fill="#000" opacity=".1"/><path d="M98 142 L200 ${80+v*4} L302 142Z" fill="#6C4CFF"/><path d="M98 142 L200 ${80+v*4} L200 142Z" fill="#000" opacity=".12"/><rect x="186" y="180" width="30" height="50" fill="#0D0F1C"/><rect x="236" y="166" width="34" height="26" fill="${v===2?"#C8FF2E":"#2a2370"}"/><rect x="128" y="166" width="30" height="26" fill="${v===2?"#C8FF2E":"#2a2370"}" opacity=".9"/>`;
-  }
-  const palm = v === 1 ? "" : `<path d="M330 230 q6-60 -4-96" stroke="#3b2f1e" stroke-width="7" fill="none"/><path d="M326 134 q-30 -6 -44 14 M326 134 q30 -10 46 8 M326 134 q-10 -26 -34 -30 M326 134 q14 -24 40 -22" stroke="#1f7a4a" stroke-width="8" fill="none" stroke-linecap="round"/>`;
-  return `<svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><rect width="400" height="260" fill="url(#${id})"/><circle cx="${v===1?80:320}" cy="70" r="30" fill="#fff6c8" opacity=".9"/>${corpo}${palm}<rect y="230" width="400" height="30" fill="${im.finalidade==="temporada"?"#e9d7a6":"#5A5D6B"}"/>${im.finalidade==="temporada"?'<path d="M0 248 q25 -8 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" stroke="#6C4CFF" stroke-width="3" fill="none" opacity=".5"/>':""}</svg>`;
-}
-const foto = (im, k) => im.fotos && im.fotos[k] ? `<img src="${esc(im.fotos[k])}" alt="Foto ${k+1} de ${esc(im.titulo)}" loading="lazy">` : ilu(im, k);
-const precoTxt = im => `${brl(im.preco)}${im.unidade ? ` <small>/${esc(im.unidade)}</small>` : ""}`;
-const zapLink = (num, txt) => `https://wa.me/${encodeURIComponent(num)}?text=${encodeURIComponent(txt)}`;
-const linkInteresse = im => zapLink(im.whatsapp || ZAP, `Olá! Vi no Chaves da Costa o anúncio "${im.titulo}" (cód. ${im.id}) e tenho interesse.`);
-
-/* busca */
-const cidades = [...new Set(ativos.map(i => i.cidade))].sort((a,b) => a.localeCompare(b, "pt-BR"));
-document.getElementById("b-cid").insertAdjacentHTML("beforeend", cidades.map(c => `<option>${esc(c)}</option>`).join(""));
-document.getElementById("busca").addEventListener("submit", e => {
-  e.preventDefault();
-  filtro.fin = document.getElementById("b-fin").value;
-  filtro.cid = document.getElementById("b-cid").value;
-  filtro.qua = Number(document.getElementById("b-qua").value);
-  marcarTabs(); render();
-  document.getElementById("imoveis").scrollIntoView({behavior:"smooth"});
-});
-const tabs = [...document.querySelectorAll(".tab")];
-function marcarTabs(){ tabs.forEach(t => t.setAttribute("aria-pressed", String(t.dataset.f === filtro.fin))); }
-tabs.forEach(t => t.addEventListener("click", () => { filtro.fin = t.dataset.f; document.getElementById("b-fin").value = filtro.fin; marcarTabs(); render(); }));
-
-/* lista */
-function render() {
-  const lista = ativos.filter(i => (!filtro.fin || i.finalidade === filtro.fin) && (!filtro.cid || i.cidade === filtro.cid) && (i.quartos || 0) >= filtro.qua);
-  const n = lista.length;
-  document.getElementById("conta").textContent = n ? `${n} ${n === 1 ? "imóvel encontrado" : "imóveis encontrados"}${filtro.cid ? " em " + filtro.cid : ""}` : "Nenhum imóvel com esses filtros";
-  document.getElementById("aviso-ex").hidden = !lista.some(i => i.exemplo);
-  document.getElementById("grade").innerHTML = n ? lista.map(im => `
-    <article class="card">
-      <a class="foto" href="#imovel-${im.id}" aria-label="Ver ${esc(im.titulo)}">${foto(im, 0)}<span class="etq e-${esc(im.finalidade)}">${nomeFin[im.finalidade] || ""}</span></a>
-      <div class="txt">
-        <div class="preco">${precoTxt(im)}</div>
-        <h3><a href="#imovel-${im.id}">${esc(im.titulo)}</a></h3>
-        <div class="loc">${esc(im.bairro)}, ${esc(im.cidade)}</div>
-        <div class="specs"><span>${im.quartos} ${im.quartos === 1 ? "quarto" : "quartos"}</span>${im.hospedes ? `<span>até ${im.hospedes} hóspedes</span>` : ""}${im.area ? `<span>${im.area} m²</span>` : ""}${im.praia ? `<span>${im.praia} m da praia</span>` : ""}</div>
-        ${im.verificado ? `<span class="ver">✓ Anunciante verificado</span>` : ""}
-        <div class="acoes"><a class="btn zap" href="${linkInteresse(im)}">WhatsApp</a><a class="btn linha" href="#imovel-${im.id}">Detalhes</a></div>
-      </div>
-    </article>`).join("") : `<div class="vazio">Nenhum imóvel com esses filtros ainda. Tente outra cidade ou finalidade.</div>`;
-}
-
-/* detalhe do imóvel */
-const det = document.getElementById("det"), gal = document.getElementById("gal");
-let ultimoFoco = null;
-function abrir(id) {
-  const im = ativos.find(i => String(i.id) === String(id));
-  if (!im) { fecharDet(); return; }
-  const nFotos = Math.max(3, (im.fotos || []).length);
-  gal.innerHTML = Array.from({length:nFotos}, (_, k) => `<div>${foto(im, k)}</div>`).join("");
-  const d = [["Quartos", im.quartos], ["Banheiros", im.banheiros], ["Vagas", im.vagas], ["Área", im.area ? im.area + " m²" : ""], ["Hóspedes", im.hospedes], ["Até a praia", im.praia ? im.praia + " m" : ""]].filter(p => p[1] !== undefined && p[1] !== "");
-  const extras = [im.minimo ? `Mínimo de ${esc(im.minimo)}` : "", im.condominio ? `Condomínio ${brl(im.condominio)}` : "", im.iptu ? `IPTU ${brl(im.iptu)}/mês` : ""].filter(Boolean).join(" · ");
-  document.getElementById("dcorpo").innerHTML = `
-    <div>
-      <span class="etq e-${esc(im.finalidade)}" style="position:static;display:inline-block">${nomeFin[im.finalidade] || ""}</span>
-      <h2 id="d-tit">${esc(im.titulo)}</h2>
-      <div class="loc">${esc(im.bairro)}, ${esc(im.cidade)} · cód. ${esc(im.id)}</div>
-      <div class="dados">${d.map(p => `<div><b>${esc(p[1])}</b><span>${p[0]}</span></div>`).join("")}</div>
-      <p>${esc(im.descricao)}</p>
-      <ul class="itens">${(im.itens || []).map(t => `<li>${esc(t)}</li>`).join("")}</ul>
-      ${im.exemplo ? `<p class="peq">Anúncio de exemplo.</p>` : ""}
-    </div>
-    <aside class="lado">
-      <div class="preco">${precoTxt(im)}</div>
-      ${extras ? `<div class="peq">${extras}</div>` : ""}
-      <div><b>${esc(im.anunciante)}</b>${im.verificado ? `<div class="ver">✓ Anunciante verificado</div>` : `<div class="peq">Anunciante ainda não verificado</div>`}</div>
-      <a class="btn zap" href="${linkInteresse(im)}">Falar no WhatsApp</a>
-      <div class="alerta">Nunca pague sinal sem confirmar quem é o dono do imóvel. <a href="#seguranca" data-fecha>Veja os cuidados</a>.</div>
-      <a class="peq" href="${zapLink(ZAP, `Quero denunciar o anúncio cód. ${im.id} do Chaves da Costa.`)}">Denunciar este anúncio</a>
-    </aside>`;
-  if (det.hidden) ultimoFoco = document.activeElement;
-  det.hidden = false; document.body.style.overflow = "hidden"; gal.scrollLeft = 0;
-  document.getElementById("fechar").focus();
-}
-function fecharDet() {
-  if (det.hidden) return;
-  det.hidden = true; document.body.style.overflow = "";
-  if (ultimoFoco && ultimoFoco.focus) ultimoFoco.focus();
-}
-function rota() {
-  const m = location.hash.match(/^#imovel-(\d+)$/);
-  if (m) abrir(m[1]); else fecharDet();
-}
-const sair = () => { if (/^#imovel-/.test(location.hash)) location.hash = "imoveis"; else fecharDet(); };
-document.getElementById("fechar").addEventListener("click", sair);
-det.addEventListener("click", e => { if (e.target === det) sair(); if (e.target.closest("[data-fecha]")) fecharDet(); });
-document.addEventListener("keydown", e => {
-  if (det.hidden) return;
-  if (e.key === "Escape") sair();
-  if (e.key === "ArrowRight") mover(1);
-  if (e.key === "ArrowLeft") mover(-1);
-});
-function mover(d) { gal.scrollTo({left: gal.scrollLeft + d * gal.clientWidth, behavior:"smooth"}); }
-document.getElementById("ant").addEventListener("click", () => mover(-1));
-document.getElementById("prox").addEventListener("click", () => mover(1));
-window.addEventListener("hashchange", rota);
-
-document.getElementById("btn-anunciar").href = zapLink(ZAP, "Olá! Quero anunciar meu imóvel no Chaves da Costa.");
-render(); rota();
+  const box = document.getElementById('rastros');
+  const cores = ['#C8FF2E', '#C8FF2E', '#6C4CFF', '#F4F3EE'];
+  let s = 7;
+  const rnd = () => (s = s * 16807 % 2147483647) / 2147483647;
+  box.innerHTML = Array.from({ length: 14 }, (_, i) => {
+    const top = Math.round(rnd() * 100);
+    const w = 8 + Math.round(rnd() * 22);
+    const d = 5 + rnd() * 7;
+    const delay = -rnd() * 12;
+    const op = 0.25 + rnd() * 0.5;
+    return '<span style="top:' + top + '%;width:' + w + '%;background:' + cores[i % 4] + ';opacity:' + op.toFixed(2) + ';animation-duration:' + d.toFixed(1) + 's;animation-delay:' + delay.toFixed(1) + 's"></span>';
+  }).join('');
 }
 </script>
 </body>
